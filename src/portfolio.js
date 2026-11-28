@@ -1,6 +1,6 @@
 const header = {
   // all the properties are optional - can be left empty or deleted
-  homepage: 'https://gsuxd.github.io/portfolio-xd',
+  homepage: 'https://gsuxd.github.io/portfolio',
   title: '',
 }
 
